@@ -1,0 +1,62 @@
+# =========================
+# ROS2 workspace
+# =========================
+build/
+install/
+log/
+
+# colcon
+.colcon/
+.colcon_install_layout
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# virtualenv
+venv/
+.env/
+
+# =========================
+# CMake / build system
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# =========================
+# VSCode / IDE
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ROS specific
+# =========================
+*.log
+*.bag
+*.db3
+
+# launch temp files
+*.launch.pyc
+
+# =========================
+# 기타
+# =========================
+*.so
+*.o
+*.a
+*.out
